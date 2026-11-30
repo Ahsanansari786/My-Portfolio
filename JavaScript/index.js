@@ -1,4 +1,4 @@
-import { db } from "/FireBase/Firebase.config.js";
+import { db } from "../FireBase/Firebase.config.js";
 
 import {
     ref,
