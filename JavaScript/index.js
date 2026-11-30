@@ -60,7 +60,7 @@ contactForm.addEventListener("submit", async function (event) {
     phone,
     email,
     subject,
-    address: massage || "User Dont Added There Address",
+    address: address || "No additional information", 
     message: message || "No additional information",
     submittedAt: serverTimestamp()
 };
