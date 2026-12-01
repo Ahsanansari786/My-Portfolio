@@ -1,6 +1,6 @@
 /* 1. Variables */
 :root {
-    --primary-color: rgb(20, 33, 61);
+    --primary-color: rgba(10, 7, 60, 0.858);
     --primary-hover: rgb(35, 55, 95);
     --secondary-color: #ffffff;
     --bg-light: #f8f9fa;
@@ -203,6 +203,13 @@ a {
     background-color: #084e96;
 }
 
+.social-btn.instagram {
+    background-color: #24292e;
+}
+
+.social-btn.instagram:hover {
+    background-color: #000000;
+}
 /* Progress card */
 .information-card {
     flex: 1 1 0;
