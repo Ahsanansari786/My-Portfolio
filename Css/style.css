@@ -1,6 +1,6 @@
 /* 1. Variables */
 :root {
-    --primary-color: rgba(10, 7, 60, 0.858);
+    --primary-color: rgba(10, 7, 60);
     --primary-hover: rgb(35, 55, 95);
     --secondary-color: #ffffff;
     --bg-light: #f8f9fa;
